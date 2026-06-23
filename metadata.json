@@ -1,0 +1,6 @@
+{
+  "name": "Pupu Smart WFM",
+  "description": "朴朴超市智能劳动力管理系统：集成高保真移动端排班原型、智能分拣共池排班适配方案以及多场景班表导入组件。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
